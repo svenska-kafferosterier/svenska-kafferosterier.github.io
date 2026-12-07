@@ -6,6 +6,7 @@
 # cafe: boolean
 # comment: string
 # courses: boolean
+# decaf: boolean
 # location: string
 # subscription: boolean
 # url: markdown formated link as string
@@ -14,10 +15,12 @@
 ---
 - name: 12 Knots Coffee Roasters
   cafe: true
+  decaf: true
   location: Trollhättan
   url: 12knotscoffee.com
   webshop: true
 - name: Ala rosteri
+  decaf: false
   location: Laholm
   url: alarosteri.se
   webshop: true
@@ -41,6 +44,7 @@
   url: arvidnordquist.se
   webshop: false
 - name: Ask Kafferosteri
+  decaf: true
   location: Torslanda
   url: askkaffe.se
   webshop: true
@@ -48,6 +52,7 @@
   cafe: false
   comment: Rosteri med kaffeprenumerationer och kurser.
   courses: false
+  decaf: false
   location: Kalmar
   singleorigin: true
   subscription: true
@@ -55,6 +60,7 @@
   webshop: true
 - name: Beanaut Coffee Roasters
   comment: Etablerat 2022.
+  decaf: false
   location: Örebro
   url: beanautroasters.com
   webshop: true
@@ -62,6 +68,7 @@
   cafe: false
   comment: Etablerat 1891. Köp Bergstrands kaffe online.
   courses: false
+  decaf: true
   location: Göteborg
   subscription: false
   url: bergstrands.se
@@ -70,6 +77,7 @@
   cafe: true
   comment: Med rosteri, kaffebar och kaffekurser.
   courses: true
+  decaf: true
   location: Östersund
   subscription: false
   url: biglakecoffee.se
@@ -78,11 +86,13 @@
   cafe: true
   comment: Med kaffebar i Seoul av alla ställen.
   courses: true
+  decaf: true
   location: Västerås
   subscription: false
   url: bjorklundskaffe.se
   webshop: true
 - name: Blakk kafferosteri
+  decaf: true
   location: Stenungsund
   url: blakkrosteri.se
   webshop: true
@@ -90,6 +100,7 @@
   cafe: false
   comment: Anordnar kaffeprovningar och har butik i Mörrum.
   courses: true
+  decaf: false
   location: Mörrum
   url: blekinge.coffee
   webshop: true
@@ -98,6 +109,7 @@
   cafe: false
   comment: Rostar bland annat den egna sorten Boråsblandning.
   courses: false
+  decaf: false
   location: Borås
   url: boraskafferosteri.se
   webshop: true
@@ -106,12 +118,14 @@
   cafe: false
   comment: Rostning av Budha Sutedja, anordnar kaffeprovningar för 5-20 personer.
   courses: true
+  decaf: false
   location: Lycksele
   url: budhaskafferosteri.se
   webshop: true
   subscription: false
 - name: Bunn Kafferosteri
   comment: Etablerat 2021.
+  decaf: true
   location: Eskilstuna
   url: bunnkafferosteri.se
   webshop: true
@@ -119,6 +133,7 @@
   cafe: false
   comment: Sikta högt, Cafegos kaffe odlas i alla fall på hög höjd.
   courses: false
+  decaf: false
   location: Trelleborg
   url: cafego.se
   webshop: true
@@ -138,6 +153,7 @@
   cafe: true
   comment: Rostas av Costas Pliatsikas i centrala Umeå.
   courses: false
+  decaf: false
   location: Umeå
   url: costasofsweden.com
   webshop: true
@@ -146,6 +162,7 @@
   cafe: false
   comment: Handrostat i Örebro.
   courses: false
+  decaf: false
   location: Örebro
   url: cozocoffee.com
   webshop: true
@@ -154,6 +171,7 @@
   cafe: true
   comment: Rosteri, cafér, bageri och event i Göteborg sen 1993.
   courses: true
+  decaf: false
   location: Göteborg
   url: damatteo.se
   webshop: true
@@ -165,6 +183,7 @@
   cafe: true
   comment: Etablerat 2009 med café på Mariatorget. Erbjuder kaffeprenumeration.
   courses: false
+  decaf: false
   location: Stockholm
   singleorigin: true
   subscription: true
@@ -181,11 +200,13 @@
   webshop: true
 - name: Fandango Coffee Roasters
   comment: Etablerat 2026.
+  decaf: false
   location: Bålsta
   url: fandangocoffee.com
   webshop: true
 - name: Fika Moose kafferosteri
   cafe: true
+  decaf: false
   location: Lerdala
   url: fikamoose.se
   webshop: true
@@ -193,6 +214,7 @@
   cafe: false
   comment: Rosteri i ett gammalt snickeri, helt enkelt.
   courses: false
+  decaf: false
   location: Säter
   url: gamlasnickeriet.se
   webshop: true
@@ -216,6 +238,7 @@
   webshop: true
 - name: Gillis Rosteri AB
   comment: Etablerat 2021.
+  eol: true
   location: Värmlands Nysäter
 - name: Gotlands Kafferosteri
   eol: true
@@ -224,6 +247,7 @@
   cafe: true
   comment: Rosteri i centrala Göteborg med egen odling i Colombia.
   courses: false
+  decaf: true
   location: Göteborg
   singleorigin: true
   subscription: true
@@ -250,6 +274,7 @@
   cafe: false
   comment: Etablerat 2016 på Gotland.
   courses: false
+  decaf: false
   location: Barlingbo
   url: guterosteri.se
   subscription: true
@@ -267,14 +292,21 @@
   cafe: false
   comment: Från att ha hyrt ut videokassetter till att bli rosteri, det är en twist
   courses: true
+  decaf: false
     som heter duga.
   location: Lidingö
   url: gashagarosteri.com
   subscription: false
   webshop: true
+- name: Haugaard kafferosteri
+  comment: Etablerat 2010.
+  location: Tollarp
+  url: haugaard.se
+  webshop: false
 - name: Hälla Kafferosteri
   cafe: true
   comment: Började som ett lunchcafé som rostade kaffe, nu är de ett rosteri som har
+  decaf: true
     lunchcafé.
   courses: false
   location: Västerås
@@ -289,10 +321,12 @@
 - name: Höga Kusten Kaffe Rosteri
   cafe: true
   comment: Etablerat 2014.
+  decaf: false
   location: Stockholm
   url: hogakustenkafferosteri.se
   webshop: true
 - name: I am Coffee
+  decaf: true
   location: Halmstad
   url: imcoffee.se
   webshop: true
@@ -312,11 +346,15 @@
   webshop: true
 - name: J28 Coffee Roasters
   comment: Etablerat 2022.
+  decaf: false
   location: Umeå
+  url: j28coffee.com
+  webshop: true
 - name: Johan & Nyström
   cafe: true
   comment: Beställ Johan & Nyströms kaffe här.
   courses: true
+  decaf: false
   location: Skogås
   subscription: false
   url: johanochnystrom.se
@@ -328,10 +366,12 @@
   webshop: false
 - name: Järna Rosteri
   comment: Rostar ekologiskt kaffe och erjuder barista-utbildningar.
+  decaf: false
   location: Järna
   url: jarnarosteri.se
   webshop: true
 - name: K&B kafferosteri
+  decaf: true
   location: Laholm
   url: kbkafferosteri.se
   webshop: true
@@ -340,6 +380,7 @@
   url: kaffekompaniet.se
   webshop: false
 - name: Kaffemissionären
+  decaf: true
   location: Stockholm
   url: kaffemissionaren.se
   webshop: true
@@ -352,6 +393,7 @@
   subscription: false
   webshop: true
 - name: Kaffero
+  decaf: false
   location: Hallsberg
   url: kaffero.se
   webshop: true
@@ -376,6 +418,7 @@
   cafe: false
   comment: Du får jättegärna komma förbi!
   courses: true
+  decaf: true
   location: Tyresö
   singleorigin: true
   subscription: true
@@ -385,11 +428,13 @@
   cafe: false
   comment: Etablerat 2013.
   courses: false
+  decaf: true
   location: Göteborg
   subscription: true
   url: kafferaven.se
   webshop: true
 - name: Kaffesmak rosteri
+  decaf: false
   location: Sollefteå
   url: kaffesmak.se
   webshop: true
@@ -400,6 +445,7 @@
 - name: Kahls Kaffe
   cafe: false
   comment: Etablerat 1911 och har både te och kaffe i sortimentet. Beställ Kahls Kaffe
+  decaf: true
     här.
   courses: true
   location: Västra Frölunda
@@ -410,12 +456,14 @@
   cafe: false
   comment: Rostar hos Gringo Nordic Coffee Roasters, skickar fraktfritt i Götet.
   courses: false
+  decaf: false
   location: Väröbacka
   url: kaprifolet.se
   webshop: true
   subscription: false
 - name: Karma Coffee
   comment: Etablerat 2014.
+  decaf: false
   location: Stockholm
   url: karmacoffee.se
   webshop: true
@@ -423,12 +471,14 @@
   cafe: true
   comment: Även cafe på Götgatan
   courses: false
+  decaf: true
   location: Stockholm
   url: kersh.se
   webshop: true
   subscription: false
 - name: Kompass kafferosteri
   cafe: true
+  decaf: false
   location: Ystad
   url: kompasskafferosteri.se
   webshop: true
@@ -436,6 +486,7 @@
   cafe: false
   comment: Etablerat 2007 med eget kafé.
   courses: false
+  decaf: true
   location: Helsingborg
   singleorigin: true
   subscription: true
@@ -445,12 +496,14 @@
   cafe: false
   comment: Stockholms äldska kafferosteri.
   courses: false
+  decaf: false
   location: Saltsjö-boo
   url: karlbergskafferosteri.se
   webshop: true
   subscription: false
 - name: Kungsholmens Kafferosteri
   cafe: true
+  decaf: true
   location: Stockholm
   url: kungsholmenskafferosteri.se
   webshop: true
@@ -461,6 +514,7 @@
   webshop: false
 - name: La Clara Coffee Roasters
   comment: Etablerat 2021.
+  decaf: true
   location: Stallarholmen
   url: laclara-coffee.com
   webshop: true
@@ -481,14 +535,15 @@
   cafe: true
   comment: Har rostat kaffe i centrala Malmö sen 2006, trivsamt café med kunniga baristor.
   courses: true
+  decaf: true
   location: Malmö
   singleorigin: true
-  subscription: true
+  subscription: false
   url: lillakafferosteriet.se
   webshop: true
-  subscription: false
 - name: Limhamns kafferosteri
   cafe: true
+  decaf: false
   location: Limhamn
   url: kafferosteri.se
   webshop: true
@@ -508,6 +563,7 @@
   cafe: true
   comment: Har kaffeprenumeration och en kaffebar på Klostergatan i Lund.
   courses: false
+  decaf: true
   location: Lund
   singleorigin: true
   subscription: true
@@ -517,6 +573,7 @@
   cafe: true
   comment: Fem kaffegårdar runt världen och rosteri i Hökarängen.
   courses: false
+  decaf: true
   location: Farsta
   subscription: true
   url: lykkegardar.se
@@ -525,12 +582,14 @@
   cafe: true
   comment: Rosteri med egen arena. Kaffebar i Karlstad och Stockholm.
   courses: false
+  decaf: false
   subscription: true
   location: Karlstad
   url: lofbergs.se
   webshop: true
 - name: Maggmma Beans
   comment: Etablerat 2025.
+  decaf: false
   location: Västerås
   url: joinmaggmma.se
   webshop: true
@@ -551,6 +610,7 @@
 - name: Morgon
   cafe: false
   comment: Grundat sommaren 2018
+  decaf: false
   location: Göteborg
   courses: false
   subscription: true
@@ -560,6 +620,7 @@
   cafe: false
   comment: Etablerat 2017 med kaffeprenumeration.
   courses: true
+  decaf: true
   location: Vaxholm
   singleorigin: true
   subscription: true
@@ -580,6 +641,7 @@
   url: oaxenkafferosteri.se
   webshop: false
 - name: Ombergs Kafferosteri
+  decaf: false
   location: Ödeshög (Omberg)
   url: ombergskafferosteri.se
   webshop: true
@@ -587,16 +649,19 @@
   cafe: false
   comment: Säljer till företag, restauranger och hotell och caféer.
   courses: false
+  decaf: true
   location: Vallentuna
   subscription: false
   url: ostindia.se
   webshop: true
 - name: Pascal café, bakery & roastery
   cafe: true
+  decaf: true
   location: Stockholm
   url: cafepascal.se
   webshop: true
 - name: Pennybridge Roasters
+  decaf: true
   location: Örebro
   url: pennybridgeroasters.com
   webshop: true
@@ -615,6 +680,7 @@
   webshop: false
 - name: Quo Coffee
   cafe: true
+  decaf: true
   location: Skärhamn
   url: quocoffee.com
   webshop: true
@@ -628,10 +694,12 @@
   webshop: true
 - name: Ritu Coffee Roasters
   comment: Etablerat 2019.
+  decaf: false
   location: Göteborg
   url: ritucoffee.com
   webshop: true
 - name: Riverdam Roastery
+  decaf: false
   location: Härnösand
   url: riverdamroastery.se
   webshop: true
@@ -639,12 +707,14 @@
   cafe: false
   comment: Familjeägt och drivet sedan 2015.
   courses: false
+  decaf: false
   location: Vadstena
   url: rosterietvadstena.se
   subscription: false
   webshop: true
 - name: Rosthuset
   comment: Etablerat 2017.
+  decaf: false
   location: Lidköping
   url: rosthuset.com
   webshop: true
@@ -652,6 +722,7 @@
   cafe: false
   comment: Ekologiskt kaffe från Kongo sedan 2017.
   courses: false
+  decaf: false
   location: Hisings Backa
   url: rutasoka.com
   singleorigin: false
@@ -661,15 +732,13 @@
   cafe: false
   comment: Med ett kaffe som heter Support your Locals, gör det!
   courses: false
+  decaf: false
   location: Järvsö
   subscription: false
   url: ravgrytet.se
   webshop: true
-- name: Råhygge Sverige AB
-  location: Tygelsjö
-  url: rahygge.com
-  webshop: true
 - name: Samson Organic Coffee
+  decaf: true
   location: Limmared
   url: samsonorganiccoffee.se
   webshop: true
@@ -677,11 +746,13 @@
   cafe: false
   comment: Etablerat 2011.
   courses: false
+  decaf: false
   location: Södra Sandby
   subscription: false
   url: sandbykafferosteri.se
   webshop: true
 - name: Sigtuna kafferosteri
+  decaf: true
   location: Knivsta
   url: sigtunakafferosteri.com
   webshop: true
@@ -689,6 +760,7 @@
   cafe: true
   comment: Kafferosteri, hantverksbageri och café.
   courses: true
+  decaf: false
   location: Linköping
   singleorigin: true
   subscription: false
@@ -696,6 +768,7 @@
   webshop: true
 - name: Skokloster Kafferosteri & Café
   cafe: true
+  decaf: false
   location: Skokloster
   url: skoklosterkafferosteri.se
   webshop: true
@@ -703,6 +776,7 @@
   cafe: false
   comment: Etablerat 2013, erbjuder kaffeprenumeration.
   courses: true
+  decaf: true
   location: Slöinge
   subscription: true
   url: sloingekafferosteri.se
@@ -716,6 +790,7 @@
   cafe: false
   comment: Etablerat 2018 och så vitt jag vet sveriges enda kafferosteri i en sjöbod.
   courses: false
+  decaf: false
   location: Smögen
   subscription: false
   url: smogenskafferosteri.se
@@ -724,6 +799,7 @@
   cafe: true
   comment: Rosteri och kaffebar sedan 2006.
   courses: false
+  decaf: true
   location: Malmö
   subscription: false
   url: solde.se
@@ -732,6 +808,7 @@
   cafe: false
   comment: Mariefreds första och enda kafferosteri!
   courses: false
+  decaf: false
   location: Mariefred
   singleorigin: true
   subscription: false
@@ -752,6 +829,7 @@
   webshop: false
 - name: Standout Coffee
   comment: Etablerat 2020.
+  decaf: true
   location: Stockholm
   url: standoutcoffee.com
   webshop: true
@@ -759,6 +837,7 @@
   cafe: false
   comment: Etablerat 2011.
   courses: false
+  decaf: true
   location: Stockholm
   subscription: false
   url: stockholmroast.se
@@ -767,12 +846,14 @@
   cafe: false
   comment: Microrosteri - endast små batcher.
   courses: false
+  decaf: true
   location: Piteå
   subscription: false
   url: getstoked.coffee
   webshop: true
 - name: Svanfeldts Coffee
   comment: Etablerat 2012.
+  decaf: true
   location: Uppsala
   url: svanfeldtscoffee.se
   webshop: true
@@ -780,6 +861,7 @@
   cafe: true
   comment: Rostar kaffe, säljer bryggutrustning på nätet och har en Mercedes-buss på Skrea Strand där dom serverar kaffe, frukost och glutenfria bakverk.
   courses: false
+  decaf: true
   location: Falkenberg
   singleorigin: true
   subscription: true
@@ -792,6 +874,7 @@
 - name: TADAH kafferosteri
   cafe: true
   comment: Etablerat 2020.
+  decaf: true
   location: Lenhovda
   url: tadah.se
   webshop: true
@@ -807,6 +890,7 @@
   cafe: true
   comment: Etablerat 2014 med rosteri och kaffebar på ett campus-område i Uppsala.
   courses: false
+  decaf: false
   location: Uppsala
   subscription: false
   url: thebrokercoffee.com
@@ -820,6 +904,7 @@
   cafe: false
   comment: Specialkaffe med passion rostat på en Diedrich IR-12
   courses: false
+  decaf: false
   subscription: false
   location: Sala
   url: tornlindskafferosteri.com
@@ -828,12 +913,14 @@
   cafe: false
   comment: Etablerat 2017. Har kaffeprenumerationer och fokus på mörkrostat.
   courses: true
+  decaf: true
   location: Uppsala
   subscription: true
   url: uppsalakafferosteri.se
   webshop: true
 - name: Volca Coffee Roaster
   cafe: true
+  decaf: false
   location: Stockholm
   url: volcacoffee.se
   webshop: true
@@ -844,17 +931,19 @@
   comment: Etablerat 2020.
   location: Ystad
   url: gardshotellet.se
-  webshop: true
+  webshop: false
 - name: White Cockatoo Coffee Roastery
   cafe: false
   comment: Cockatoo Coffee är ett småskaligt kafferosteri med en passion för specialkaffe och hållbarhet
   courses: false
+  decaf: false
   location: Bålsta
   singleorigin: true
   subscription: true
   url: cockatoocoffee.se
   webshop: true
 - name: Ziiip Coffee
+  decaf: true
   location: Skogås
   url: ziiipcoffee.se
   webshop: true
@@ -870,12 +959,14 @@
   cafe: true
   comment: Etablerat maj 2007. Har kaffeprenumeration och är öppet för bokade besök.
   courses: false
+  decaf: false
   location: Järpen
   singleorigin: true
   subscription: true
   url: arekafferosteri.se
   webshop: true
 - name: Östra Grevie kafferosteri
+  decaf: false
   location: Vellinge
   url: ostragreviekafferosteri.se
   webshop: true
