@@ -503,7 +503,7 @@
   subscription: false
 - name: Kungsholmens Kafferosteri
   cafe: true
-  decaf: false
+  decaf: true
   location: Stockholm
   url: kungsholmenskafferosteri.se
   webshop: true
