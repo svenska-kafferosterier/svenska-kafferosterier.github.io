@@ -198,6 +198,12 @@
   location: Uppsala
   url: etnia.se
   webshop: true
+- name: Experience Coffee
+  comment: Mikrorosteri på Bergsbrunnagatan i Uppsala, där The Broker låg. Rostar
+    i små satser och låter besökare rosta sitt eget kaffe.
+  location: Uppsala
+  url: experiencecoffee.se
+  webshop: true
 - name: Fandango Coffee Roasters
   comment: Etablerat 2026.
   decaf: false
@@ -299,7 +305,7 @@
   subscription: false
   webshop: true
 - name: Haugaard kafferosteri
-  comment: Etablerat 2010.
+  comment: Etablerat 2010. Säljs via återförsäljare, bland annat Kaffecompagniet.
   location: Tollarp
   url: haugaard.se
   webshop: false
@@ -887,14 +893,11 @@
   url: tivedskafferosteri.se
   webshop: true
 - name: The Broker Coffee Roastery
-  cafe: true
   comment: Etablerat 2014 med rosteri och kaffebar på ett campus-område i Uppsala.
-  courses: false
-  decaf: false
+    Webbshoppen har varit tom sedan hösten 2025 och Experience Coffee rostar nu
+    på samma adress.
+  eol: true
   location: Uppsala
-  subscription: false
-  url: thebrokercoffee.com
-  webshop: true
 - name: The Beautiful Bean
   comment: Rostaren bakom The Beautiful Bean har flyttat till USA men deras Darkside
     Blend rostas fortfarande i Sverige av Muttley and Jack’s.
